@@ -1,5 +1,15 @@
 # Lab Meeting Agendas
 
+## LM11, 11/18/2026 -- start of RWeek 11
+
+* RWeek 11 runs for two weeks of real time, until 12/1. MTE applies to the period 11/18-12/1. No PAL on 11/24; next PAL is 12/1.
+* Chalk talks:
+  * Sofia: "Chemistry LLM"
+  * Son: TBD
+  * Aaron: "how training length and the Adam optimizer shape length generalization"
+
+## no LM10 due to Priestley Award lecture
+
 ## LM9, 11/4/2026 -- start of RWeek 9
 
 * no meeting next week
