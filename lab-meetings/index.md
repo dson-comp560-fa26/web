@@ -1,11 +1,25 @@
 # Lab Meeting Agendas
 
+
+## LM12a, 12/2/2026 -- start of RWeek 12
+
+* Please complete the anonymous course evaluation: <https://forms.cloud.microsoft/r/uWKqnijp0w>
+* RWeek 12 runs for 18 days of real time, until 12/19. 
+  * MTE applies to the period 12/2-12/19. 
+  * Required PAL next Tuesday 12/8 as usual.
+  * Submit optional additional PALs as needed, 12/9-12/19.
+* Chalk talks:
+  * Harrison (Second Brain?)
+  * Rayyan (IBM STair?)
+  * Kevin 
+  * Phu
+
 ## LM11, 11/18/2026 -- start of RWeek 11
 
 * RWeek 11 runs for two weeks of real time, until 12/1. MTE applies to the period 11/18-12/1. No PAL on 11/24; next PAL is 12/1.
 * Chalk talks:
   * Sofia: "Chemistry LLM"
-  * Son: TBD
+  * Son: "Concept Bottleneck Models"
   * Aaron: "how training length and the Adam optimizer shape length generalization"
 
 ## no LM10 due to Priestley Award lecture
