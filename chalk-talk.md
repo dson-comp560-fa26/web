@@ -23,4 +23,3 @@ Current schedule:
 | 12/9 (LM12b) | Khang |  |
 | 12/9 (LM12b) | Latherine |  |
 | 12/9 (LM12b) | John |  |
-| 12/9 (LM12b) | Hemanth |  |

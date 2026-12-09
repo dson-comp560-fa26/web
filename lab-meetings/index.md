@@ -1,6 +1,15 @@
 # Lab Meeting Agendas
 
 
+## LM12b, 12/9/2026 -- RWeek 12 continues
+
+* Review of final reports and posters guidelines: see the [Final artifacts page](../reports/) on the main course page.
+* Chalk talks:
+  * Khang
+  * Latherine
+  * John
+
+
 ## LM12a, 12/2/2026 -- start of RWeek 12
 
 * Please complete the anonymous course evaluation: <https://forms.cloud.microsoft/r/uWKqnijp0w>
